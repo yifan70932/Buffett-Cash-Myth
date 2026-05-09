@@ -1,0 +1,4 @@
+indicator,n_obs,mean_value,logit_coef,logit_p,auc
+Berkshire Cash %,101,12.871980,0.048750,0.339093,0.612362
+VIX (monthly avg),312,20.998718,-0.057038,0.001511,0.375586
+Shiller CAPE,313,28.209585,0.236913,0.000000,0.837566

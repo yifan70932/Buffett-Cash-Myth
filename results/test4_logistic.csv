@@ -1,0 +1,2 @@
+n_obs,n_drawdown_labels,base_rate_pct,logit_intercept,logit_intercept_se,logit_intercept_p,logit_cash_coef,logit_cash_se,logit_cash_p,roc_auc
+101,27,26.732673,-1.646596,0.715518,0.021377,0.048750,0.050996,0.339093,0.612362

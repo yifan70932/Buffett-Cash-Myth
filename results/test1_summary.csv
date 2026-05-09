@@ -1,0 +1,2 @@
+n_cash_peaks,n_hits,hit_rate_pct,baseline_prob_pct,excess_pp,window_months,drawdown_threshold_pct
+8,1,12.5000,29.2000,-16.7000,12,10

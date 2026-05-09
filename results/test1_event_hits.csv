@@ -1,0 +1,9 @@
+cash_peak_date,cash_pct,cash_billion,hit_within_12mo,subsequent_drawdown_start,subsequent_decline_pct
+2000-12-31,8.84,12.0,False,—,—
+2004-12-31,22.76,43.0,False,—,—
+2007-12-31,16.22,44.3,False,—,—
+2009-12-31,10.3,30.6,False,—,—
+2012-12-31,10.97,46.9,False,—,—
+2017-12-31,16.52,116.0,True,2018-01-26,-10.2%
+2020-12-31,15.83,138.3,False,—,—
+2024-12-31,28.96,334.2,False,—,—
